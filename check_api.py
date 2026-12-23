@@ -2,7 +2,7 @@
 import requests
 
 BASE_URL = "https://script-flame-smokeless.ngrok-free.dev/v1"
-API_KEY = "sE4NVkd2xqqR3gq-NflMsoKX9jPc1FPkoFFTNHTCZBY"
+API_KEY = ""
 
 response = requests.post(
     BASE_URL + "/chat/completions",
